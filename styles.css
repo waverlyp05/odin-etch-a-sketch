@@ -1,7 +1,8 @@
 body {
     margin: 0;
     box-sizing: border-box;
-    width: 50vw;
+    height: 100vh;
+
 }
 
 div {
@@ -12,6 +13,8 @@ div {
 .container {
     display: flex;
     flex-direction: column;
+    flex-wrap: wrap;
+    height: 100%;
 }
 
 .row {
